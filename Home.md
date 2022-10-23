@@ -2,7 +2,7 @@
 
 Here we follow the process of writing and running an fully Simulated Lotteria!
 
-There are some points and hard but not impossible to make stuff.
+There are some points and are hard but not impossible to make stuff.
 
 Before anything else.
 
