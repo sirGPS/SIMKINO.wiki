@@ -11,6 +11,8 @@ Helps to understanding it first.
 
     * UI type
 
+    * Features Set
+
 
 
 2. Medium Level is the whole idea and the ideas that federate the cell process.
