@@ -4,4 +4,4 @@
 * DRAW
 * EDIT SEED
 * SET SEED TO `NOW`
-* Print Stats
+* PRINT STATS
