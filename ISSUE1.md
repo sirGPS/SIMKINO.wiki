@@ -1,4 +1,4 @@
-# ISSUE #1
+# ISSUE1
 
 Name: SolidSeed
 
