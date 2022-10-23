@@ -6,23 +6,19 @@ Helps to understanding it first.
 ## Levels
 
 1. Higher level is the whole appliance itself and its "cell" in the cosmos.
-
-1. Reality Check
-
+    *. Reality Check
 2. Medium Level is the whole idea and the ideas that federate the cell process.
-
-1. Glossary
-2. Concept Logistics
-3. reality check
-
+    *. Glossary
+    *. Concept Logistics
+    *. reality check
 3. Lower level is what the code does or intents to does. 
--1. coding ideas
--2. adding features
--3. removing features
--4. modifying features
--5. bug fixing
--6. feature testing
--7. reality check
+    *. coding ideas
+    *. adding features
+    *. removing features
+    *. modifying features
+    *. bug fixing
+    *. feature testing
+    *. reality check
 
 
 
