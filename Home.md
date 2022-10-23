@@ -11,4 +11,4 @@ Before anything else.
 **John Von Neuman**
 
 The wiki is Divided in two parts.
-The [Features Catalog] and the Issues.
+The [Features Catalog] (Features Catalog) and the Issues.
