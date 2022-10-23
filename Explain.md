@@ -7,7 +7,7 @@ Helps to understanding it first.
 
 1. Higher level is the whole appliance itself and its "cell" in the cosmos.
 
-     *. Reality Check
+* Reality Check
 
 2. Medium Level is the whole idea and the ideas that federate the cell process.
      
