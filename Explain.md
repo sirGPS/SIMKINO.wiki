@@ -9,6 +9,10 @@ Helps to understanding it first.
 
     * Reality Check
 
+    * UI type
+
+
+
 2. Medium Level is the whole idea and the ideas that federate the cell process.
      
     * Glossary
