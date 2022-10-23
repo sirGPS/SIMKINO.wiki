@@ -9,7 +9,7 @@ LIMA BUNNY are those features that working well but their actions will not satis
 * List:
     * Issue 1# Seed remains constant through runtime.
 
-Currently the seed is an instance of class named `class ClassSeed:` with the return value as `seed.value`.
-The issue is considered fixed at Edit Seed Card which the user manually edits the seed.
+    Currently the seed is an instance of class named `class ClassSeed:` with the return value as `seed.value`.
+    The issue is considered fixed at Edit Seed Card which the user manually edits the seed.
 
 
