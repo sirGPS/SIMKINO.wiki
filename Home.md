@@ -6,7 +6,7 @@ There are some points and are hard but not impossible to make stuff.
 
 Before anything else.
 
-``Anyone who thinks that machines return true random; he is in state of sin.``
+> Anyone who thinks that machines return true random; he is in state of sin.
 
 **John Von Neuman**
 
