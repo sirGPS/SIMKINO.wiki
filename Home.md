@@ -8,7 +8,7 @@ Before anything else.
 
 > Anyone who thinks that machines return true random; he is in state of sin.
 
-**John Von Neuman**
+*John Von Neuman
 
 The wiki is Divided in two parts.
 The   [Feature_Catalog](Feature_Catalog) and the Issues.
